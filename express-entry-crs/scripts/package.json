@@ -1,0 +1,22 @@
+{
+    "name": "crs-calculator-cli",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Calculate Canada's Express Entry Comprehensive Ranking System (CRS) score.",
+    "bin": {
+        "crs": "./crs-cli.js"
+    },
+    "type": "module",
+    "scripts": {
+        "test": "node --test",
+        "update-crs-script": "node update-crs-script.mjs",
+        "fmt": "oxfmt --check .",
+        "fmt:fix": "oxfmt .",
+        "lint": "oxlint .",
+        "lint:fix": "oxlint --fix ."
+    },
+    "devDependencies": {
+        "oxfmt": "^0.43.0",
+        "oxlint": "^1.58.0"
+    }
+}

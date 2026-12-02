@@ -1,3 +1,6 @@
 node_modules/
 CLAUDE.md
 crs-tool-udit.js
+/.claude/
+/.codex/
+/profile.json
